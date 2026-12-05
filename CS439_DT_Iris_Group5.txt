@@ -1,0 +1,29 @@
+Libraries Used:
+- numpy
+- pandas
+- matplotlib
+- scikit-learn (sklearn)
+
+Modules Used:
+- sklearn.datasets (load_iris)
+- sklearn.model_selection (train_test_split)
+- sklearn.preprocessing (StandardScaler)
+- sklearn.decomposition (PCA)
+- sklearn.tree (DecisionTreeClassifier, plot_tree)
+- sklearn.metrics (accuracy_score)
+- matplotlib.pyplot
+- matplotlib.colors (ListedColormap)
+
+
+Division of Labor:
+
+ 
+Daniel
+- 
+
+
+Milan
+- 
+
+Alban
+- 
