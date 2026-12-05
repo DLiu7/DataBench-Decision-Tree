@@ -19,7 +19,9 @@ Division of Labor:
 
  
 Daniel
-- 
+- Task 1: Data loading and preprocessing
+- Task 2: PCA
+- Task 3: Decision tree training and evaluation
 
 
 Milan
