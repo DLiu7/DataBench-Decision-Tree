@@ -25,7 +25,7 @@ Daniel
 
 
 Milan
-- 
+- Task 4: Evaluation (test accuracy, tree depth and leaf count; converting the PCA split back to original units)
 
 Alban
 - 
